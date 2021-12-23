@@ -17,6 +17,13 @@ Scrum in Agile is a process that allows software development teams to **focus on
 **Sprint Retrospective** [Sprint end day]:
 
 **Sprint Planning**:
+> PO Discuss goal of sprint
+
+> Review available resources, holidays etc
+
+> SM give suggestion of target story points based on sprint velocity
+
+> Finalize the sprint goal
 
 **Story Refinement**:
 > Review upcoming sprint
